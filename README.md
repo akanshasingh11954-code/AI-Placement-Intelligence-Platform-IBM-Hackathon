@@ -26,7 +26,7 @@ This platform helps students become industry-ready by analyzing their profiles a
 * **AI Logic:** Natural Language Processing (NLP) for Resume Parsing
 
 ## 📂 Deliverables
-1. **[Functional prototype] link- (test-hai-bhai.vercel.app)
+1. **[Functional prototype] link- (https://test-hai-bhai.vercel.app/)
 2. **[Business Model Explanation]
 3. **[Source Code]
 4. **[Demo Video] link- (https://drive.google.com/file/d/1giak5zI3gJcffIm1lgvB694Q2GTRrGZc/view?usp=drivesdk)
